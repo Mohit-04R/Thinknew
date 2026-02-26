@@ -1,24 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import { Routes, Route } from "react-router-dom";
+import Topvar from "./topvar";
+import Destionation from './pages/destionation';
+import Aboutus from './pages/aboutus';
+import Services from './pages/services';
+import Blog from './pages/blog';
+import Contact from './pages/contact';
+
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Topvar />
+        <Routes>
+        <Route path="/" element={<Destionation />} />
+        <Route path="/aboutus" element={<Aboutus />} />
+        <Route path="/services" element={<Services />} />
+        <Route path= "/blog" element ={<Blog/>}/>
+        <Route path= "/contact" element ={<Contact/>}/>
+      </Routes>
+    </>
   );
 }
 

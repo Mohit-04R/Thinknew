@@ -1,0 +1,157 @@
+.contact-1 {
+    text-align: center;
+    margin-top: -17%;
+}
+
+.contact-1 {
+    text-align: center;
+    margin-top: -24%;
+}
+
+.contact-1 h2 {
+    font-size: 90px;
+    color: white;
+}
+
+.ues {
+    margin-top: 18%;
+    background-color: #00000000;
+}
+
+.questions {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+.question-1 {
+    background: linear-gradient(138.95deg,#f2f4f9,rgba(242,244,249,0) 63.81%);
+    padding: 20px 70px;
+    border-radius: 10px;
+}
+
+
+.uks-1 {
+    display: flex;
+    align-items: center;
+}
+
+.uks-1 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.uwes-1 img {
+    width: 100%;
+    height: auto;
+}
+
+.add-1 h3 {
+    color: #0f1216;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.add-1 p {
+    font-size: 16px;
+    color: #4d5765;
+    font-weight: 400;
+    margin-top: -4px;
+    line-height: 32px;
+}
+
+.add-1 a {
+    text-decoration: none;
+    color: #FF5A00;
+}
+
+.frrl-1 h2 {
+    font-size: 36px;
+    color: #FF5A00;
+    font-weight: 600;
+}
+
+.uo-1 {
+    display: flex;
+    gap: 10px;
+}
+
+
+.uo-1 input[type="name"] {
+    background-color: #f5f8fd;
+    border: 2px solid #f5f8fd;
+    height: 24px;
+    margin-bottom: 20px;
+    padding: 14px 148px 14px 20px;
+    border-radius: 6px;
+    outline: none;
+}
+
+.uo-1 input[type="email"] {
+      background-color: #f5f8fd;
+    border: 2px solid #f5f8fd;
+    height: 24px;
+    margin-bottom: 20px;
+    padding: 14px 148px 14px 20px;
+    border-radius: 6px;
+      outline: none;
+
+}
+
+.uo-1 input[type="subject"] {
+      background-color: #f5f8fd;
+    border: 2px solid #f5f8fd;
+    height: 24px;
+    margin-bottom: 20px;
+    padding: 14px 148px 14px 20px;
+    border-radius: 6px;
+      outline: none;
+
+}
+
+.uo-1 input[type="phone"] {
+       background-color: #f5f8fd;
+    border: 2px solid #f5f8fd;
+    height: 24px;
+    margin-bottom: 20px;
+    padding: 14px 148px 14px 20px;
+    border-radius: 6px;
+      outline: none;
+
+}
+
+.mesw input[type="message"] {
+    width: 96%;
+    padding: 14px 4px 140px 20px;
+     border-radius: 6px;
+      margin-bottom: 50px;
+        background-color: #f5f8fd;
+    border: 2px solid #f5f8fd;
+      outline: none;
+}
+
+.butttttttooooonssss a {
+    background-color: #FF5A00;
+    padding: 23px 33px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.butttttttooooonssss svg {
+    position: relative;
+    top: 3px;
+    left: 8px;
+}
+
+.mapslive {
+    margin-top: 90px;
+    display: flex;
+    justify-content: center;
+}
+
+.butttttttooooonssss {
+    margin-bottom: 60px;
+}
